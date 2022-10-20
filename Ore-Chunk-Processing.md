@@ -1,8 +1,8 @@
 Tier 1 > Smelt > Drop in Fluid(Water) > ((50% Iron Nugget),(50% Copper Nugget),(50% Redstone))
 
-Tier 1 > Mix (saw dust) > Blast > Chill > Deploy(Coal Meal) > Tier 2
+Tier 1 > Mix (infernal saw dust) > Blast > Chill > Deploy(Coal Meal) > Tier 2
 
-
+Tier 2 > Melt > ((00mb molten iron),(00mb molten brass),(00mb destabilized redstone)
 
 
 
